@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Academico - Socavon 2 </title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="icon" href="fondo_escudo (1).png">
+</head>
+<body class="bg-info">
+    <nav class="navbar navbar-dark bg-danger shadow px-3 d-flex justify-content-between">
+        <span class="navbar-brand fw-bold mb-0 h1">Colegio Socavon 2 - Convenio </span>
+        <button class="btn btn-warning d-lg-none">☰Menù</button>
+    </nav>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-2 p-0">
+                <div class="offcanvas-lg offcanvas-start bg-primary text-white vh-100 shadow "tabindex="-1" id="menuLateral">
+                    <div class="offcanvas-header border-bottom border-warning">
+                        <h5 class="offcanvas-title fw-bold ">Gestion</h5>
+                        <button type="button" class="btn-close btn-close-white d-lg-none " data-bs-dismiss="offcanvas " data-bs-target="#menuLateral" aria-label="cerrar"></button>
+                    </div>
+                    <div class="offcanvas-body d-flex flex-column p-3 ">
+                        <h5 class="fw-bold mb-4 border-bottom border-info pb-3">Navegacio</h5>
+                        <a href="#" class="btn btn-success fw-bold w-100 mb-2 text-start ">
+                            Lista de Estudiantes
+                        </a>
+                        <a href="#" class="btn btn-warning fw-bold w-100 mb-2 text-start">
+                            Regisatro de Notas
+                        </a>
+                        <a href="#" class="btn btn-danger fw-bold w-100 mt-auto text-start">
+                            Cerrar Sesion
+                        </a>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="col-12 col-lg-10 px-lg-4 mt-4">
+                <div class="card shadow border-0">
+                    <div class="card-header bg-success text-white py-3">
+                        <h4 class="m-0 fw-bold ">Estudiantes 6to "A"(Sistemas)</h4>
+                    </div>
+                    <div class="card-body ">
+                        <div class="table-responsive">
+                            <table class="table table-striped table-nover align-middle">
+                                <thead class="table-warning ">
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Nombre</th>
+                                        <th>Promedio</th>
+                                        <th>Estado </th>
+                                        <th>Acciones</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="fw-bold text-primary ">
+                                            #001
+                                        </td>
+                                        <td>
+                                            Aguilario Quispe Pablo Moisès
+                                        </td>
+                                        <td>
+                                            96
+                                        </td>
+                                        <td>
+                                            <span class=" badge bg-success">Aprobado</span>
+                                        </td>
+                                        <td>
+                                            <div class="d-flex gap-2">
+                                                <button class="btn btn-sm btn-warning fw-bold text-dark">Editar</button>
+                                                <button class="btn btn-sm btn-danger fw-bold ">Borrar</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <nav class="mt-4 ">
+                            <ul class="pagination justify-content-end mb-0">
+                                <li class="page-item disabled">
+                                    <a href="@" class="page-link">Anterior</a>
+                                </li>
+                                <li class="page-item active">
+                                    <a href="@" class="page-link">1</a>
+                                </li>
+                                <li class="page-item">
+                                    <a href="@" class="page-link">2</a>
+                                </li>
+                                <li class="page-item">
+                                    <a href="@" class="page-link">3</a>
+                                </li>
+                                <li class="page-item">
+                                    <a href="@" class="page-link">Siguiente</a>
+                                </li>
+                                
+                            </ul>
+
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js
+    "></script>
+</body>
+</html>
